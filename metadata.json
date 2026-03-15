@@ -1,0 +1,5 @@
+{
+  "name": "Media Duration Checker",
+  "description": "A utility to check the duration of audio and video files from links or local uploads.",
+  "requestFramePermissions": []
+}
